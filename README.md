@@ -4,12 +4,12 @@
 [![rank](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/Ngntier/text-from-dad-3289d175/rank.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
 [![reward](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/Ngntier/text-from-dad-3289d175/reward.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
 
-Good, your car passed inspection. Now check the spare tire, it has been flat since graduation and optimism is not a jack.
+A dad's deadpan rescue text, complete with a secret he has kept for years.
 
 ## Run it
 
 ```sh
-python3 -P -s main.py
+python3 main.py
 ```
 
 ---
